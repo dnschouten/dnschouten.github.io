@@ -42,6 +42,12 @@ ninja.data = [{
           section: "News",},{id: "news-our-latest-review-on-the-current-state-of-multimodal-ai-in-medicine-has-been-published-in-medical-image-analysis",
           title: 'Our latest review on the current state of multimodal AI in medicine has...',
           description: "",
+          section: "News",},{id: "news-triple-miccai-update-happy-to-share-that-i-ve-been-invited-to-share-our-top-ranking-solutions-for-2-miccai-challenges-on-top-of-an-accepted-paper-on-breast-cancer-segmentation",
+          title: 'Triple MICCAI update! Happy to share that I’ve been invited to share our...',
+          description: "",
+          section: "News",},{id: "news-beyond-excited-that-our-team-ranked-first-in-the-mama-mia-challenge-on-predicting-pathological-complete-response-in-breast-cancer-patients",
+          title: 'Beyond excited that our team ranked first in the MAMA MIA challenge on...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
