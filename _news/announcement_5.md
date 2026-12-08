@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-08-01 15:59:00-0400
+date: 2025-06-06 16:11:00-0400
 inline: true
 related_posts: false
 ---
 
-Triple MICCAI update! Happy to share that I've been invited to share our top-ranking solutions for 2 MICCAI challenges on top of an accepted paper on breast cancer segmentation.
+Our latest review on the current state of multimodal AI in medicine has been published in [Medical Image Analysis](https://www.sciencedirect.com/science/article/pii/S1361841525001689)!

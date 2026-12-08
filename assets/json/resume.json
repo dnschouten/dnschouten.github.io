@@ -1,20 +1,28 @@
 {
   "basics": {
     "name": "Daan Schouten",
-    "role": "PhD Candidate in Medical AI",
+    "role": "ML Research Engineer",
     "image": "",
-    "email": "daan.schouten at radboudumc dot nl",
+    "email": "schoutendn at gmail dot com",
     "phone": "",
-    "bio": "Daan is a fourth-year PhD candidate at the Computational Pathology Group. His research mainly revolves around multimodal AI in medicine, with a focus on MRI and digital pathology in both prostate cancer and breast cancer."
+    "bio": "Daan is an ML research engineer with a strong interest in LLM evaluation and interpretability. Previously, his PhD research centred on multimodal AI in medicine, with a focus on training models that learn jointly from multimodal imaging data such as MRI and digital pathology."
   },
   "work": [
+    {
+      "name": "kaiko.ai",
+      "position": "ML Engineer",
+      "location": "Amsterdam (NL)",
+      "startDate": "2026-05-01",
+      "endDate": "2026-11-30",
+      "summary": "Built evaluation infrastructure and benchmarks for the large-scale evaluation of in-house trained large language models."
+    },
     {
       "name": "Radboudumc",
       "position": "PhD Candidate",
       "location": "Nijmegen (NL)",
       "startDate": "2022-02-01",
-      "endDate": "2026-02-01",
-      "summary": "Multimodal AI for prostate cancer diagnostics."
+      "endDate": "2026-04-30",
+      "summary": "Multimodal AI for prostate cancer diagnostics. Built large-scale self-supervised pretraining environments, introduced a novel cross-modal distillation framework transferring pathology knowledge to radiology, and developed tools for terabyte-scale histopathology data collection and processing."
     },
     {
       "name": "Stanford University",
@@ -22,7 +30,7 @@
       "location": "Stanford (USA)",
       "startDate": "2025-01-01",
       "endDate": "2025-06-30",
-      "summary": "AI for breast cancer diagnostics."
+      "summary": "AI research on MRI-based breast cancer detection and treatment response prediction after chemotherapy, which led to winning the international MICCAI 2025 competition on treatment response prediction."
     }
   ],
   "education": [

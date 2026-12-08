@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-06-06 16:11:00-0400
+date: 2026-05-01 15:59:00-0400
 inline: true
 related_posts: false
 ---
 
-Our latest review on the current state of multimodal AI in medicine has been published in [Medical Image Analysis](https://www.sciencedirect.com/science/article/pii/S1361841525001689)!
+Time for a new chapter: I have joined [kaiko](https://kaiko.ai/) as an ML Engineer to work on LLM evaluation!

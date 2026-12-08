@@ -1417,3 +1417,8 @@ figure.cover {
     color: #23212d !important;
   }
 }
+
+// News dates on the landing page and /news/ in the accent colour
+.news table th {
+  color: var(--global-theme-color);
+}

@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Candidate @ <a href="https://computationalpathologygroup.eu/">Computational Pathology Group</a>
+subtitle: ML Research Engineer
 
 profile:
   align: right
@@ -19,11 +19,7 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-I am currently a final-year PhD candidate at the [Computational Pathology Group](https://computationalpathologygroup.eu/). My research interest primarily revolves around multimodal AI in medicine, with a focus on imaging modalities such as MRI and digital pathology.
-
-Medical imaging modalities are often complementary in nature, where each modality contributes unique information to a patient's status. To build truly capable AI models, we need to work on models that can transcend the boundaries of individual imaging modalities, make cross-modality predictions and learn from multimodal data. One of the projects I'm currently most passionate about aims to leverage pathology-specific information for MRI-based treatment response prediction in breast cancer.
+I am an ML research engineer with a strong interest in LLM evaluation and interpretability. Previously, my PhD research centred on multimodal AI in medicine, with a focus on training models that learn jointly from multimodal imaging data such as MRI and digital pathology.
