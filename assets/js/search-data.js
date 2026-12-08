@@ -9,14 +9,7 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
-          title: "blog",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/blog/";
-          },
-        },{id: "nav-publications",
+  },{id: "nav-publications",
           title: "publications",
           description: "",
           section: "Navigation",
@@ -42,18 +35,27 @@ ninja.data = [{
           section: "News",},{id: "news-our-latest-review-on-the-current-state-of-multimodal-ai-in-medicine-has-been-published-in-medical-image-analysis",
           title: 'Our latest review on the current state of multimodal AI in medicine has...',
           description: "",
-          section: "News",},{id: "news-triple-miccai-update-happy-to-share-that-i-ve-been-invited-to-share-our-top-ranking-solutions-for-2-miccai-challenges-on-top-of-an-accepted-paper-on-breast-cancer-segmentation",
-          title: 'Triple MICCAI update! Happy to share that I’ve been invited to share our...',
+          section: "News",},{id: "news-triple-miccai-update-happy-to-share-that-i-ve-been-invited-to-present-our-top-ranking-solutions-for-two-miccai-challenges-on-top-of-an-accepted-paper-on-breast-cancer-segmentation",
+          title: 'Triple MICCAI update! Happy to share that I’ve been invited to present our...',
           description: "",
           section: "News",},{id: "news-beyond-excited-that-our-team-ranked-first-in-the-mama-mia-challenge-on-predicting-pathological-complete-response-in-breast-cancer-patients",
-          title: 'Beyond excited that our team ranked first in the MAMA MIA challenge on...',
+          title: 'Beyond excited that our team ranked first in the MAMA-MIA challenge on predicting...',
+          description: "",
+          section: "News",},{id: "news-time-for-a-new-chapter-i-have-joined-kaiko-as-an-ml-engineer-to-work-on-llm-evaluation",
+          title: 'Time for a new chapter: I have joined kaiko as an ML Engineer...',
+          description: "",
+          section: "News",},{id: "news-happy-to-share-that-our-work-on-a-multimodal-imaging-pretraining-framework-has-been-accepted-for-the-main-miccai-2026-conference",
+          title: 'Happy to share that our work on a multimodal imaging pretraining framework has...',
+          description: "",
+          section: "News",},{id: "news-it-was-a-pleasure-to-discuss-our-work-on-self-supervised-learning-from-multimodal-imaging-data-at-miccai-2026-thank-you-all-for-dropping-by",
+          title: 'It was a pleasure to discuss our work on self-supervised learning from multimodal...',
           description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%64%61%61%6E.%73%63%68%6F%75%74%65%6E@%72%61%64%62%6F%75%64%75%6D%63.%6E%6C", "_blank");
+          window.open("mailto:%73%63%68%6F%75%74%65%6E%64%6E@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-github',
@@ -67,7 +69,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/daan-schouten-0b7800b1", "_blank");
+          window.open("https://www.linkedin.com/in/dnschouten", "_blank");
         },
       },{
         id: 'social-scholar',
